@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>КРАСОТКА — салон красоты</title>
+<meta name="description" content="Салон красоты «Красотка»: стрижки, окрашивание, перманентный макияж, ресницы, косметолог, педикюр. Работаем до 20:00, кофе в подарок.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,500;1,300;1,500&family=Manrope:wght@300;400;600&family=Unbounded:wght@300;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="blob" aria-hidden="true"></div>
+
+<header class="top">
+  <div class="wrap top__in">
+    <a class="logo" href="#top">KRASOTKA</a>
+    <nav class="nav">
+      <a href="#about">Салон</a>
+      <a href="#price">Услуги</a>
+      <a href="#visit">Визит</a>
+    </nav>
+    <span class="until">до 20:00</span>
+    <a class="pill" href="#price">Услуги и цены</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="stage" aria-hidden="true">
+    <svg class="arches" viewBox="0 0 600 600">
+      <path class="arch a1" d="M60 600 V300 a240 240 0 0 1 480 0 V600"/>
+      <path class="arch a2" d="M130 600 V310 a170 170 0 0 1 340 0 V600"/>
+      <path class="arch a3" d="M200 600 V320 a100 100 0 0 1 200 0 V600"/>
+    </svg>
+    <div class="badge">
+      <svg viewBox="0 0 120 120"><defs><path id="bc" d="M60 60 m-47 0 a47 47 0 1 1 94 0 a47 47 0 1 1 -94 0"/></defs>
+        <text><textPath href="#bc" textLength="292" lengthAdjust="spacing">кофе в подарок · красотка · кофе в подарок · </textPath></text></svg>
+      <span>☕</span>
+    </div>
+    <p class="stage__cap">красота<br><em>без спешки</em></p>
+  </div>
+  <div class="wrap hero__in">
+    <p class="kicker reveal">салон красоты · кофе в подарок</p>
+    <h1 class="mega" aria-label="Красотка">
+      <span class="row r1"><i>К</i><i>Р</i><i>А</i><i>С</i></span>
+      <span class="row r2"><i>О</i><i>Т</i><i>К</i><i>А</i></span>
+    </h1>
+    <div class="hero__foot">
+      <p class="lead reveal">Уютный салон и вкусный кофе. Мастера с большим опытом — от стрижки до перманентного макияжа.</p>
+      <a class="btn reveal" href="#price"><span>Смотреть услуги</span><b>↓</b></a>
+    </div>
+  </div>
+  <svg class="lash" viewBox="0 0 120 60" aria-hidden="true">
+    <g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round">
+      <path d="M4 54 Q60 70 116 54"/>
+      <path d="M12 52 L2 34"/><path d="M28 56 L18 28"/><path d="M46 58 L40 24"/>
+      <path d="M62 59 L62 22"/><path d="M78 58 L84 24"/><path d="M94 56 L104 28"/><path d="M108 52 L118 34"/>
+    </g>
+  </svg>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>стрижки</span><em>✦</em><span>окрашивание</span><em>✦</em><span>перманентный макияж</span><em>✦</em><span>ресницы</span><em>✦</em><span>косметолог</span><em>✦</em><span>педикюр</span><em>✦</em><span>депиляция</span><em>✦</em><span>массаж</span><em>✦</em>
+    <span>стрижки</span><em>✦</em><span>окрашивание</span><em>✦</em><span>перманентный макияж</span><em>✦</em><span>ресницы</span><em>✦</em><span>косметолог</span><em>✦</em><span>педикюр</span><em>✦</em><span>депиляция</span><em>✦</em><span>массаж</span><em>✦</em>
+  </div>
+</div>
+
+<section class="about" id="about">
+  <div class="wrap about__grid">
+    <div class="about__num reveal"><span data-count="6">0</span><small>направлений<br>красоты под одной крышей</small></div>
+    <div class="about__txt">
+      <h2 class="h2 reveal">Красота <em>без спешки</em>, с чашкой кофе</h2>
+      <p class="reveal">Мы — не конвейер. В «Красотке» вас встретят, угостят кофе и подберут то, что действительно подойдёт: стрижку под форму лица, цвет под тон кожи, брови и губы — естественно, в акварельной технике.</p>
+      <ul class="facts reveal">
+        <li><b>15</b> услуг в прайсе</li>
+        <li><b>20:00</b> работаем до</li>
+        <li><b>☕</b> кофе в подарок</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="price" id="price">
+  <div class="wrap">
+    <div class="price__head">
+      <h2 class="h2 reveal">Услуги <em>и цены</em></h2>
+      <div class="tabs reveal" role="tablist">
+        <button class="on" data-f="all">Все</button>
+        <button data-f="hair">Волосы</button>
+        <button data-f="face">Лицо</button>
+        <button data-f="body">Тело и ногти</button>
+      </div>
+    </div>
+    <ul class="list">
+      <li data-c="face"><span class="n">01</span><h3>Перманентный макияж губ</h3><p>акварельная техника</p><b>6 500 ₽</b></li>
+      <li data-c="face"><span class="n">02</span><h3>Перманентный макияж бровей</h3><p>пудровое напыление</p><b>6 500 ₽</b></li>
+      <li data-c="face"><span class="n">03</span><h3>Межресничка</h3><p>выразительный взгляд</p><b>6 500 ₽</b></li>
+      <li data-c="face"><span class="n">04</span><h3>Наращивание ресниц</h3><p>аккуратно и надолго</p><b>2 500 ₽</b></li>
+      <li data-c="face"><span class="n">05</span><h3>Косметолог</h3><p>уход за кожей</p><b>3 500 ₽</b></li>
+      <li data-c="hair"><span class="n">06</span><h3>Сложное окрашивание</h3><p>цвет с характером</p><b>от 6 000 ₽</b></li>
+      <li data-c="hair"><span class="n">07</span><h3>Женская стрижка · длинные</h3><p>форма и здоровье волос</p><b>2 000 ₽</b></li>
+      <li data-c="hair"><span class="n">08</span><h3>Женская стрижка · средние</h3><p></p><b>1 700 ₽</b></li>
+      <li data-c="hair"><span class="n">09</span><h3>Женская стрижка · короткие</h3><p></p><b>1 500 ₽</b></li>
+      <li data-c="hair"><span class="n">10</span><h3>Стрижка секущихся кончиков</h3><p>бережно к длине</p><b>1 200 ₽</b></li>
+      <li data-c="hair"><span class="n">11</span><h3>Мужская стрижка</h3><p></p><b>1 200 ₽</b></li>
+      <li data-c="hair"><span class="n">12</span><h3>Детская стрижка</h3><p></p><b>1 000 ₽</b></li>
+      <li data-c="body"><span class="n">13</span><h3>Педикюр</h3><p></p><b>2 500–3 500 ₽</b></li>
+      <li data-c="body"><span class="n">14</span><h3>Депиляция · воск, шугаринг</h3><p></p><b>300–1 700 ₽</b></li>
+      <li data-c="body"><span class="n">15</span><h3>Процедуры по телу, массаж</h3><p></p><b>2 000–3 000 ₽</b></li>
+    </ul>
+    <p class="note reveal">С 1 ноября цены выросли на 200 ₽ — точную стоимость уточняйте у мастера.</p>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap visit__in">
+    <h2 class="mega2 reveal">Ждём <em>вас</em></h2>
+    <div class="visit__grid">
+      <div class="card reveal">
+        <small>Время работы</small>
+        <p>до 20:00</p>
+      </div>
+      <div class="card reveal">
+        <small>Гостям</small>
+        <p>кофе в подарок</p>
+      </div>
+      <div class="card reveal">
+        <small>В прайсе</small>
+        <p><a href="#price">15 услуг,<br>6 направлений</a></p>
+      </div>
+    </div>
+    <a class="btn btn--big reveal" href="#price"><span>Выбрать услугу</span><b>↑</b></a>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <span class="logo">KRASOTKA</span>
+    <span>© 2026 · Салон красоты</span>
+  </div>
+</footer>
+<nav class="dock" aria-label="Быстрая навигация">
+  <a href="#about" data-s="about">Салон</a>
+  <a href="#price" data-s="price">Услуги</a>
+  <a href="#visit" data-s="visit">Визит</a>
+  <a class="dock__call" href="#price">Цены</a>
+</nav>
+<script src="script.js"></script>
+</body>
+</html>
